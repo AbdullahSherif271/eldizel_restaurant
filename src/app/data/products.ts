@@ -68,8 +68,8 @@ export const PRODUCTS: Product[] = [
 
 
   // ===== بوكسات =====
-  { id: 'bx2', name: 'ميكس بوكس', description: 'أرز + 2 بانية مشوح + 2 ستربس + بطاطس + صوص شيدر', price: 125, image: 'images/mix-box.jpg', categoryId: 'boxes' },
-  { id: 'bx3', name: 'شاورما بوكس', description: 'أرز + شاورما فراخ + بطاطس + صوص شيدر', price: 125, image: 'images/shawerma-box.jpg', categoryId: 'boxes' },
+  { id: 'bx2', name: 'ميكس بوكس', description: 'أرز + 2 بانية مشوح + 2 ستربس + بطاطس + صوص شيدر', price: 135, image: 'images/mix-box.jpg', categoryId: 'boxes' },
+  { id: 'bx3', name: 'شاورما بوكس', description: 'أرز + شاورما فراخ + بطاطس + صوص شيدر', price: 135, image: 'images/shawerma-box.jpg', categoryId: 'boxes' },
   { id: 'bx1', name: 'شير بوكس', description: '4 ساندوتشات ميني "1 شاورما + 1 سوسيس + 1 فرايد تشيكن + 1 برجر"', price: 180, image: 'images/share.jpg', categoryId: 'boxes', bestSeller: true, badge: "مميز" },
   // ===== عروض =====
   { id: 'off7', name: 'عرض كده رضا', description: '٤ ساندوتش بطاطس سوري', price: 100, image: 'images/7.jpg', categoryId: 'offers' },
@@ -119,11 +119,11 @@ export const PRODUCTS: Product[] = [
   { id: 'cs-x', name: 'كريب ميكس جبن', description: 'ميكس جبن موتزاريلا + رومي + صوص شيدر', price: 75, image: 'images/crepe7.jpg', categoryId: 'crepe' },
 
   // ===== ميكسات كريب =====
-  { id: 'mx1', name: 'سوبر لايت', description: 'ميكس جبن + بطاطس', price: 90, image: 'images/mix-crepe10.jpg', categoryId: 'crepe' },
-  { id: 'mx2', name: 'سوبر ميكس', description: 'ستربس + بانية + بطاطس', price: 130, image: 'images/mix-crepe4.jpg', categoryId: 'crepe' },
-  { id: 'mx3', name: 'سوبر كرانشي', description: 'ستربس + شيش + سوسيس', price: 130, image: 'images/mix-crepe8.jpg', categoryId: 'crepe' },
-  { id: 'mx4', name: 'سوبر كريسبي', description: 'بانية + شاورما فراخ + ستربس', price: 135, image: 'images/crepe2.jpg', categoryId: 'crepe' },
-  { id: 'mx5', name: 'سوبر تشيكن', description: 'بانية + شاورما فراخ + شيش', price: 135, image: 'images/mix-crepe12.jpg', categoryId: 'crepe', bestSeller: true, badge: 'مميز' },
+  { id: 'mx1', name: 'سوبر لايت', description: 'ميكس جبن + بطاطس', price: 95, image: 'images/mix-crepe10.jpg', categoryId: 'crepe' },
+  { id: 'mx2', name: 'سوبر ميكس', description: 'ستربس + بانية + بطاطس', price: 125, image: 'images/mix-crepe4.jpg', categoryId: 'crepe' },
+  { id: 'mx3', name: 'سوبر كرانشي', description: 'ستربس + شيش + سوسيس', price: 125, image: 'images/mix-crepe8.jpg', categoryId: 'crepe' },
+  { id: 'mx4', name: 'سوبر كريسبي', description: 'بانية + شاورما فراخ + ستربس', price: 130, image: 'images/crepe2.jpg', categoryId: 'crepe' },
+  { id: 'mx5', name: 'سوبر تشيكن', description: 'بانية + شاورما فراخ + شيش', price: 130, image: 'images/mix-crepe12.jpg', categoryId: 'crepe', bestSeller: true, badge: 'مميز' },
   { id: 'mx6', name: 'سوبر ديزل', description: 'بانية + شاورما فراخ + شيش + هوت دوج', price: 140, image: 'images/mix-crepe.jpg', categoryId: 'crepe', bestSeller: true, badge: 'مميز' },
 
   // ===== ركن السوري =====
@@ -134,10 +134,10 @@ export const PRODUCTS: Product[] = [
   // ===== ركن البطاطس =====
   { id: 'pt5', name: 'ساندوتش سوبر فرايز', description: 'بطاطس + طماطم + خيار + كاتشب + مايونيز + صوص شيدر', price: 50, image: 'images/sandwich-potato.jpg', categoryId: 'potato', bestSeller: true, badge: 'جديد' },
   { id: 'pt4', name: 'كريب بطاطس', description: 'بطاطس + طماطم + كاتشب + مايونيز', price: 60, image: 'images/potato-crepe.jpg', categoryId: 'potato' },
-  { id: 'pt3', name: 'لودد فرايز', description: 'بطاطس + قطع ستربس + صوص شيدر + صوص باربيكيو + فلفل هاليبينو', price: 65, image: 'images/loaded2.jpg', categoryId: 'potato', bestSeller: true, badge: 'جديد' },
-  { id: 'pt1', name: 'تشيز فرايز', description: 'بطاطس متغرقة بصوص الشيدر', price: 40, image: 'images/cheesy-potato.jpg', categoryId: 'potato' },
-  { id: 'pt2', name: 'ميكس فرايز', description: 'بطاطس متغرقة بصوص الشيدر + صوص باربيكيو', price: 50, image: 'images/loaded.jpg', categoryId: 'potato' },
-  { id: 'pt6', name: 'سبايسي تشيز فرايز', description: 'بطاطس متغرقة بصوص الشيدر + هوت صوص', price: 50, image: 'images/spicy-fries.jpg', categoryId: 'potato' },
+  { id: 'pt3', name: 'لودد فرايز', description: 'بطاطس + قطع ستربس + صوص شيدر + صوص باربيكيو + فلفل هاليبينو', price: 75, image: 'images/loaded2.jpg', categoryId: 'potato', bestSeller: true, badge: 'جديد' },
+  { id: 'pt1', name: 'تشيز فرايز', description: 'بطاطس متغرقة بصوص الشيدر', price: 50, image: 'images/cheesy-potato.jpg', categoryId: 'potato' },
+  { id: 'pt2', name: 'ميكس فرايز', description: 'بطاطس متغرقة بصوص الشيدر + صوص باربيكيو', price: 60, image: 'images/loaded.jpg', categoryId: 'potato' },
+  { id: 'pt6', name: 'سبايسي تشيز فرايز', description: 'بطاطس متغرقة بصوص الشيدر + هوت صوص', price: 65, image: 'images/spicy-fries.jpg', categoryId: 'potato' },
 
   // ===== إضافات للكريب =====
   { id: 'ac1', name: 'جبنة رومي (إضافة)', description: 'إضافة للكريب', price: 20, image: 'images/romy.jpg', categoryId: 'crepe' },
@@ -172,5 +172,5 @@ export const PRODUCTS: Product[] = [
 
   // ===== الحواوشي =====
   { id: 'p13', name: 'حواوشى لحم بلدى', description: '125 جرام لحم بلدى صافى', price: 60, image: 'images/hawawshy-spinner.webp', categoryId: 'new', bestSeller: true, badge: 'جديد' },
-  { id: 'p14', name: 'ساندوتش القنبلة', description: 'قطعة بانية + شاورما فراخ + قطعة ستربس + جبنة موتزاريلا + تركي مدخن + طماطم + خيار + خس + صوص باربيكيو + صوص شيدر', price: 150, image: 'images/qon.jpg', categoryId: 'new', bestSeller: true, badge: 'جديد' },
+  { id: 'p14', name: 'ساندوتش القنبلة', description: 'ربع بانية فريش + ربع شاورما فراخ + ربع ستربس + ربع برجر لحم + جبنة موتزاريلا + تركي مدخن + طماطم + خيار + خس + صوص باربيكيو + صوص شيدر', price: 180, image: 'images/qon2.jpg', categoryId: 'new', bestSeller: true, badge: 'جديد' },
 ];
