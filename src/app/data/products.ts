@@ -26,21 +26,15 @@ const sd = (
 
 export const PRODUCTS: Product[] = [
   // ===== ساندوتشات تشيكن =====
-  // مثال: إضافة bestSeller و badge لـ بيج ديزل
   sd('cs1', 'بيج ديزل', 'شرائح بانية متبلة + خس + خيار + مايونيز + صوص شيدر + باربيكيو', 100, 165, 'chicken-sandwiches', 'images/dizel.jpg', { bestSeller: true, badge: 'مميز' }),
-
   sd('cs2', 'بيج تيستي', 'شرائح بانية متبلة + خس + خيار + مايونيز + صوص تيستي', 100, 165, 'chicken-sandwiches', 'images/dizel1.jpg'),
   sd('cs3', 'بيج فاير', 'شرائح بانية متبلة + خس + مايونيز + هوت صوص + فلفل هالبينو', 100, 165, 'chicken-sandwiches', 'images/fire1.jpg'),
   sd('cs4', 'تشيكن رانش', 'شرائح بانية متبلة + مايونيز + خيار + خس + صوص رانش', 100, 165, 'chicken-sandwiches', 'images/ranch1.jpg'),
   sd('cs5', 'تشيز بارتي', 'شرائح بانية متبلة + خس + خيار + اكسترا شيدر', 100, 165, 'chicken-sandwiches', 'images/cheesy1.jpg'),
-
-  // مثال آخر: إضافة مميز لـ بوم
   sd('cs6', 'بوم', 'شرائح بانية متبلة + مايونيز + خيار + خس + جبنة موتزاريلا', 120, 190, 'chicken-sandwiches', 'images/cheesy.jpg', { badge: 'جديد' }),
-
   sd('cs7', 'رينجز كينج', 'شرائح بانية متبلة + خس + حلقات بصل + مايونيز + باربيكيو + سلامي', 120, 195, 'chicken-sandwiches', 'images/dizel2.jpg'),
   sd('cs8', 'ستيكس كينج', 'شرائح بانية متبلة + خس + مايونيز + صوص شيدر + موتزاريلا ستيكس', 120, 195, 'chicken-sandwiches', 'images/sticks.jpg'),
   sd('cs9', 'تورنيدو ديزل', 'شرائح بانية متبلة + خس + خيار + مايونيز + باربيكيو + بيف بيكون', 115, 185, 'chicken-sandwiches', 'images/double.jpg'),
-
   { id: 'cs10', name: 'سموكي ستربس', description: 'شرائح ستربس + خيار + خس + صوص شيدر + باربيكيو + تركي مدخن', price: 135, image: 'images/broast.webp', categoryId: 'chicken-sandwiches' },
   { id: 'cs11', name: 'سوبر بروست', description: 'شرائح بانية دبل + خيار + خس + صوص شيدر + باربيكيو', price: 120, image: 'images/broast1.jpg', categoryId: 'chicken-sandwiches', bestSeller: true, badge: 'مميز' },
 
@@ -49,9 +43,7 @@ export const PRODUCTS: Product[] = [
   sd('bs1', 'تشيز برجر', 'برجر + خيار + خس + صوص شيدر + ثاوزاند ايلاند', 100, 165, 'beef-sandwiches', 'images/brgr.jpg', { bestSeller: true, badge: 'مميز' }),
   sd('bs2', 'سبايسي برجر', 'برجر + خيار + خس + صوص شيدر + ثاوزاند ايلاند + هوت صوص', 100, 165, 'beef-sandwiches', 'images/spicy-brgr.jpg'),
   sd('bs3', 'ميكسيكان برجر', 'برجر + هوت دوج + خيار + خس + صوص شيدر + ثاوزاند ايلاند', 105, 175, 'beef-sandwiches', 'images/mixican-brgr.jpg'),
-
   sd('bs4', 'سماش برجر', 'سماش برجر + خيار + خس + بصل مكرمل + بيكون + صوص شيدر + صوص تيستي', 130, 185, 'beef-sandwiches', 'images/smash.jpg'),
-
   sd('bs5', 'فولكانو برجر', 'سماش برجر + خيار + خس + حلقات بصل + بيكون + صوص شيدر + صوص تيستي', 130, 185, 'beef-sandwiches', 'images/volcano.jpg'),
   { id: 'bs6', name: 'ميكس ديزل', description: 'شريحة بانية + شريحة برجر + خس + خيار + صوص شيدر + ثاوزاند ايلاند', price: 165, image: 'images/mix.jpg', categoryId: 'beef-sandwiches' },
   { id: 'bs7', name: 'سوبر هوت دوج', description: 'أصابع هوت دوج + خس + خيار + مايونيز + ثاوزاند ايلاند', price: 110, image: 'images/sandwich-ss.jpg', categoryId: 'beef-sandwiches' },
@@ -66,27 +58,25 @@ export const PRODUCTS: Product[] = [
   { id: 'fm5', name: 'إكسترا ميل', description: '5 قطع بروست + أرز بسمتي + 5 خبز + بطاطس + كلوسلو', price: 265, image: 'images/crispy.jpg', categoryId: 'fried-meals', available: false },
   { id: 'fm6', name: 'جامبو ميل', description: '6 قطع بروست + أرز بسمتي + 6 خبز + بطاطس + كلوسلو', price: 310, image: 'images/crispy.jpg', categoryId: 'fried-meals', available: false },
 
-
   // ===== بوكسات =====
   { id: 'bx2', name: 'ميكس بوكس', description: 'أرز + 2 بانية مشوح + 2 ستربس + بطاطس + صوص شيدر', price: 135, image: 'images/mix-box.jpg', categoryId: 'boxes' },
   { id: 'bx3', name: 'شاورما بوكس', description: 'أرز + شاورما فراخ + بطاطس + صوص شيدر', price: 135, image: 'images/shawerma-box.jpg', categoryId: 'boxes' },
-  { id: 'bx1', name: 'شير بوكس', description: '4 ساندوتشات ميني "1 شاورما + 1 سوسيس + 1 فرايد تشيكن + 1 برجر"', price: 180, image: 'images/share.jpg', categoryId: 'boxes', bestSeller: true, badge: "مميز" },
-  // ===== عروض =====
-  { id: 'off7', name: 'عرض كده رضا', description: '٤ ساندوتش بطاطس سوري', price: 100, image: 'images/7.jpg', categoryId: 'offers' },
-  { id: 'off2', name: 'عرض التفويلة', description: 'ريزو + ساندوتش بطاطس سوري', price: 100, image: 'images/2.jpg', categoryId: 'offers' },
-  { id: 'off4', name: 'عرض السولو', description: 'شاورما سوري أو ستربس سوري + بطاطس + بيج كولا', price: 100, image: 'images/4.jpg', categoryId: 'offers' },
-  { id: 'off5', name: 'عرض الصفقة', description: '٢ ساندوتش سوري بطاطس + حواوشي', price: 100, image: 'images/5.jpg', categoryId: 'offers' },
-  { id: 'off6', name: 'عرض القضية ممكن', description: 'قطعتين بانيه مشوح + قطعتين ستربس + أرز بسمتي + بطاطس + صوص + بيج كولا', price: 125, image: 'images/6.jpg', categoryId: 'offers' },
-  { id: 'off8', name: 'عرض الكينج', description: 'ساندوتش سوبر بروست حجم كبير + لودد فرايز', price: 150, image: 'images/8.jpg', categoryId: 'offers' },
-  { id: 'off3', name: 'عرض الدويتو', description: '٢ تشيز برجر سنجل + بطاطس + بيج كولا', price: 165, image: 'images/3.jpg', categoryId: 'offers' },
-  { id: 'off9', name: 'عرض القنابل', description: '٢ ساندوتش القنبلة + بطاطس + بيج كولا (شاورما + ستربس + بانيه فريش + تركي مدخن + موتزاريلا + صوص شيدر)', price: 300, image: 'images/9.jpg', categoryId: 'offers' },
-  { id: 'off1', name: 'عرض الشلة', description: '٢ شير بوكس + بطاطس + ٢ بيج كولا (شاورما + سوسيس + فرايد تشيكن + برجر)', price: 360, image: 'images/1.jpg', categoryId: 'offers' },
+  { id: 'bx1', name: 'شير بوكس', description: '4 ساندوتشات ميني "1 شاورما + 1 سوسيس + 1 فرايد تشيكن + 1 برجر"', price: 180, image: 'images/share.jpg', categoryId: 'boxes', bestSeller: true, badge: 'مميز' },
 
+  // ===== عروض =====
+  { id: 'off1', name: 'عرض الطاقة', description: 'ساندوتش دبل (تشيكن أو بيف) + بطاطس + بيج كولا', price: 170, oldPrice: 195, image: 'images/1.jpg', categoryId: 'offers', bestSeller: true, badge: 'مميز' },
+  { id: 'off2', name: 'عرض المظاييط', description: 'كريب زنجر + ريزو + بطاطس + بيج كولا', price: 185, oldPrice: 210, image: 'images/2.jpg', categoryId: 'offers', bestSeller: true, badge: 'مميز' },
+  { id: 'off3', name: 'عرض الأناقة', description: 'ريزو + بطاطس سوري', price: 100, oldPrice: 125, image: 'images/3.jpg', categoryId: 'offers' },
+  { id: 'off4', name: 'عرض الدويتو', description: '2 كريب زنجر + 2 بيج كولا', price: 195, oldPrice: 210, image: 'images/4.jpg', categoryId: 'offers' },
+  { id: 'off5', name: 'عرض الإعصار', description: '2 ريزو + 2 بيج كولا', price: 165, oldPrice: 190, image: 'images/5.jpg', categoryId: 'offers' },
+  { id: 'off6', name: 'عرض البشوات', description: '2 ساندوتش سنجل (تشيكن أو بيف) + 2 بطاطس + 2 بيج كولا', price: 210, oldPrice: 260, image: 'images/6.jpg', categoryId: 'offers' },
+  { id: 'off7', name: 'عرض السلطان', description: 'كريب ميكس جريل فراخ (زنجر + شاورما + شيش) + بطاطس + بيج كولا', price: 120, oldPrice: 140, image: 'images/7.jpg', categoryId: 'offers', badge: 'جديد' },
+  { id: 'off8', name: 'عرض أنا وأنت', description: 'كريب + ساندوتش دبل (تشيكن أو بيف) + بطاطس + بيج كولا', price: 200, oldPrice: 225, image: 'images/8.jpg', categoryId: 'offers', bestSeller: true, badge: 'مميز' },
   // ===== العروض (وجبات عائلية) =====
   { id: 'of1', name: 'وجبة عائلية 8 قطع', description: '8 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 420, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
   { id: 'of2', name: 'وجبة عائلية 10 قطع', description: '10 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 500, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
-  { id: 'of3', name: 'وجبة عائلية 12 قطعة', description: '12 قطعة دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 590, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
-  { id: 'of4', name: 'وجبة عائلية 14 قطعة', description: '14 قطعة دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 670, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
+  { id: 'of3', name: 'وجبة عائلية 12 قطعة', description: '12 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 590, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
+  { id: 'of4', name: 'وجبة عائلية 14 قطعة', description: '14 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 670, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
   { id: 'of5', name: 'وجبة عائلية 16 قطعة', description: '16 قطعة دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 750, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
 
   // ===== كريب فراخ =====
@@ -105,17 +95,8 @@ export const PRODUCTS: Product[] = [
   { id: 'cm2', name: 'كريب كفتة', description: ' كفتة + جبنة موتزاريلا + طماطم + فلفل + كاتشب + مايونيز', price: 85, image: 'images/crepe4.jpg', categoryId: 'crepe' },
   { id: 'cm3', name: 'كريب سوسيس', description: ' سوسيس + جبنة موتزاريلا + طماطم + فلفل + كاتشب + مايونيز', price: 80, image: 'images/crepe5.jpg', categoryId: 'crepe' },
   { id: 'cm4', name: 'كريب هوت دوج', description: ' هوت دوج + جبنة موتزاريلا + طماطم + فلفل + كاتشب + مايونيز', price: 80, image: 'images/crepe6.jpg', categoryId: 'crepe' },
-  // { id: 'cm5', name: 'كريب سجق', description: 'كريب لحوم', price: 80, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cm6', name: 'كريب شاورما لحم', description: 'كريب لحوم', price: 110, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cm7', name: 'كريب فاهيتا لحم', description: 'كريب لحوم', price: 110, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cm8', name: 'كريب ميكس جريل لحوم', description: 'كريب لحوم', price: 120, image: IMG, categoryId: 'crepe', available: false },
 
   // ===== كريب حلو و حادق =====
-  // { id: 'cs-n', name: 'كريب نوتيلا', description: 'كريب حلو', price: 75, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cs-l', name: 'كريب لوتس', description: 'كريب حلو', price: 75, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cs-f', name: 'كريب فواكه', description: 'كريب حلو', price: 75, image: IMG, categoryId: 'crepe', available: false },
-  // { id: 'cs-r', name: 'كريب جبنة رومي', description: 'كريب حادق', price: 75, image: IMG, categoryId: 'crepe' },
-  // { id: 'cs-m', name: 'كريب جبنة موتزاريلا', description: 'كريب حادق', price: 75, image: IMG, categoryId: 'crepe' },
   { id: 'cs-x', name: 'كريب ميكس جبن', description: 'ميكس جبن موتزاريلا + رومي + صوص شيدر', price: 75, image: 'images/crepe7.jpg', categoryId: 'crepe' },
 
   // ===== ميكسات كريب =====
@@ -153,7 +134,6 @@ export const PRODUCTS: Product[] = [
   // ===== إضافات جانبية =====
   { id: 'sd11', name: 'ريزو', description: 'رز ابيض بتتبيلة خاصة مضاف عليه قطع ستربس + صوص باربيكيو', price: 80, image: 'images/rizo.jpg', categoryId: 'additions', bestSeller: true, badge: 'مميز' },
   { id: 'sd1', name: 'كلوسلو صغير', description: 'إضافة جانبية', price: 10, image: 'images/clos.jpg', categoryId: 'additions', available: false },
-  // { id: 'sd2', name: 'كلوسلو كبير', description: 'إضافة جانبية', price: 30, image: 'images/clos.jpg', categoryId: 'additions' },
   { id: 'sd3', name: 'صوص شيدر', description: 'إضافة جانبية', price: 20, image: 'images/gbna.jpg', categoryId: 'additions' },
   { id: 'sd4', name: 'باربيكيو', description: 'إضافة جانبية', price: 15, image: 'images/bbq.jpg', categoryId: 'additions' },
   { id: 'sd5', name: 'بيج تيستي', description: 'إضافة جانبية', price: 15, image: 'images/tastys.jpg', categoryId: 'additions' },
@@ -163,11 +143,9 @@ export const PRODUCTS: Product[] = [
   { id: 'sd9', name: 'هوت صوص', description: 'إضافة جانبية', price: 10, image: 'images/hot.jpg', categoryId: 'additions' },
   { id: 'sd10', name: 'تومية', description: 'إضافة جانبية', price: 10, image: 'images/tom.jpg', categoryId: 'additions' },
   { id: 'sd12', name: 'أرز بسمتي صغير', description: 'إضافة جانبية', price: 20, image: 'images/bsmty.jpg', categoryId: 'additions' },
-  // { id: 'sd13', name: 'أرز بسمتي كبير', description: 'إضافة جانبية', price: 40, image: 'images/gbna.jpg', categoryId: 'additions' },
   { id: 'sd14', name: 'قطعة بروست', description: 'إضافة جانبية', price: 50, image: 'images/broast.jpg', categoryId: 'additions', available: false },
   { id: 'sd15', name: 'قطعة ستربس', description: 'إضافة جانبية', price: 30, image: 'images/strips1.jpg', categoryId: 'additions' },
   { id: 'sd16', name: 'بطاطس صغير', description: 'إضافة جانبية', price: 15, image: 'images/potato-packet.jpg', categoryId: 'additions' },
-  // { id: 'sd17', name: 'بطاطس كبير', description: 'إضافة جانبية', price: 30, image: 'images/gbna.jpg', categoryId: 'additions' },
   { id: 'sd18', name: 'موتزاريلا ستيكس', description: 'إضافة جانبية', price: 15, image: 'images/mozzarilla.jpg', categoryId: 'additions' },
 
   // ===== الحواوشي =====

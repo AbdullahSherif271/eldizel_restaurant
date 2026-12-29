@@ -24,7 +24,7 @@
     <div class="foot">
       <div class="price">
         <strong>{{ effective().price }} {{ currency }}</strong>
-        @if (product().oldPrice) { <del>{{ product().oldPrice }}</del> }
+        @if (product().oldPrice) { <del>{{ product().oldPrice }} {{ currency }}</del> }
       </div>
 
       @if (!available()) {
