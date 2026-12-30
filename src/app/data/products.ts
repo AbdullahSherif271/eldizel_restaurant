@@ -71,7 +71,7 @@ export const PRODUCTS: Product[] = [
   { id: 'off5', name: 'عرض الإعصار', description: '2 ريزو + 2 بيج كولا', price: 165, oldPrice: 190, image: 'images/5.jpg', categoryId: 'offers' },
   { id: 'off6', name: 'عرض البشوات', description: '2 ساندوتش سنجل (تشيكن أو بيف) + 2 بطاطس + 2 بيج كولا', price: 210, oldPrice: 260, image: 'images/6.jpg', categoryId: 'offers' },
   { id: 'off7', name: 'عرض السلطان', description: 'كريب ميكس جريل فراخ (زنجر + شاورما + شيش) + بطاطس + بيج كولا', price: 120, oldPrice: 140, image: 'images/7.jpg', categoryId: 'offers', badge: 'جديد' },
-  { id: 'off8', name: 'عرض أنا وأنت', description: 'كريب + ساندوتش دبل (تشيكن أو بيف) + بطاطس + بيج كولا', price: 200, oldPrice: 225, image: 'images/8.jpg', categoryId: 'offers', bestSeller: true, badge: 'مميز' },
+  { id: 'off8', name: 'عرض أنا وأنت', description: 'كريب زنجر + ساندوتش سنجل (تشيكن أو بيف) + بطاطس + بيج كولا', price: 200, oldPrice: 225, image: 'images/8.jpg', categoryId: 'offers', bestSeller: true, badge: 'مميز' },
   // ===== العروض (وجبات عائلية) =====
   { id: 'of1', name: 'وجبة عائلية 8 قطع', description: '8 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 420, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
   { id: 'of2', name: 'وجبة عائلية 10 قطع', description: '10 قطع دجاج + 2 أرز + بطاطس + كلوسلو + هوت صوص + تومية + 8 كايزر', price: 500, image: 'images/family.webp', categoryId: 'fried-meals', available: false },
